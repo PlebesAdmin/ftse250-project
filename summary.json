@@ -3,55 +3,55 @@
     "ticker":"AML.L",
     "name":"Aston Martin Lagonda global Holdings plc",
     "pct_change_1w":null,
-    "latest_close":28.11,
+    "latest_close":31.96,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":613798
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":3130693
   },
   {
     "ticker":"ASC.L",
     "name":"Ardmore Shipping Corporation",
     "pct_change_1w":null,
-    "latest_close":434.5,
+    "latest_close":417.5,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":31864
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":196405
   },
   {
     "ticker":"ATG.L",
     "name":"Auction Technology Group plc",
     "pct_change_1w":null,
-    "latest_close":435.8,
+    "latest_close":441.4,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":19216
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":40208
   },
   {
     "ticker":"BAB.L",
     "name":"Babcock International Group PLC",
     "pct_change_1w":null,
-    "latest_close":1209.5,
+    "latest_close":1226.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":37377
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":357335
   },
   {
     "ticker":"BAG.L",
     "name":"A.G. BARR p.l.c.",
     "pct_change_1w":null,
-    "latest_close":582.54,
+    "latest_close":580.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":8029
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":26576
   },
   {
     "ticker":"BBY.L",
     "name":"Balfour Beatty plc",
     "pct_change_1w":null,
-    "latest_close":932.34,
+    "latest_close":947.5,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":219060
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":159777
   },
   {
     "ticker":"BOY.L",
@@ -59,62 +59,62 @@
     "pct_change_1w":null,
     "latest_close":922.5,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":82542
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":177785
   },
   {
     "ticker":"BP.L",
     "name":"BP p.l.c.",
     "pct_change_1w":null,
-    "latest_close":544.9,
+    "latest_close":527.9,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":2693243
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":11773326
   },
   {
     "ticker":"BREE.L",
     "name":"Breedon Group plc",
     "pct_change_1w":null,
-    "latest_close":308.0,
+    "latest_close":304.6,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":7177
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":190917
   },
   {
     "ticker":"BWY.L",
     "name":"Bellway p.l.c.",
     "pct_change_1w":null,
-    "latest_close":2010.0,
+    "latest_close":2068.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":10132
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":45742
   },
   {
     "ticker":"CCR.L",
     "name":"C&C Group plc",
     "pct_change_1w":null,
-    "latest_close":110.4,
+    "latest_close":111.08,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":91735
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":178113
   },
   {
     "ticker":"CHG.L",
     "name":"Chemring Group PLC",
     "pct_change_1w":null,
-    "latest_close":616.0,
+    "latest_close":619.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":49380
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":531168
   },
   {
     "ticker":"CKN.L",
     "name":"Clarkson PLC",
     "pct_change_1w":null,
-    "latest_close":4810.0,
+    "latest_close":4556.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":555
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":5467
   },
   {
     "ticker":"COA.L",
@@ -122,170 +122,170 @@
     "pct_change_1w":null,
     "latest_close":70.25,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":115598
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":7342167
   },
   {
     "ticker":"CRST.L",
     "name":"Crest Nicholson Holdings plc",
     "pct_change_1w":null,
-    "latest_close":31.6,
+    "latest_close":31.94,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":217163
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":957506
   },
   {
     "ticker":"CURY.L",
     "name":"Currys plc",
     "pct_change_1w":null,
-    "latest_close":140.6,
+    "latest_close":139.4,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":74353
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":348211
   },
   {
     "ticker":"CWK.L",
     "name":"Cranswick plc",
     "pct_change_1w":null,
-    "latest_close":5090.0,
+    "latest_close":5060.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":2329
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":22774
   },
   {
     "ticker":"CWR.L",
     "name":"Ceres Power Holdings plc",
     "pct_change_1w":null,
-    "latest_close":223.36,
+    "latest_close":228.24,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":113396
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":504901
   },
   {
     "ticker":"DEC.L",
     "name":"Diversified Energy Company PLC",
     "pct_change_1w":null,
-    "latest_close":960.0,
+    "latest_close":947.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":6629
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":16865
   },
   {
     "ticker":"DNLM.L",
     "name":"Dunelm Group plc",
     "pct_change_1w":null,
-    "latest_close":845.0,
+    "latest_close":821.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":7943
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":61999
   },
   {
     "ticker":"DOCS.L",
     "name":"Dr. Martens plc",
     "pct_change_1w":null,
-    "latest_close":46.95,
+    "latest_close":44.05,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":61361
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":1126859
   },
   {
     "ticker":"DOM.L",
     "name":"Domino's Pizza Group plc",
     "pct_change_1w":null,
-    "latest_close":228.2,
+    "latest_close":225.6,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":18322
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":60410
   },
   {
     "ticker":"DSCV.L",
     "name":"discoverIE Group plc",
     "pct_change_1w":null,
-    "latest_close":739.0,
+    "latest_close":781.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":21750
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":66561
   },
   {
     "ticker":"ELM.L",
     "name":"Elementis plc",
     "pct_change_1w":null,
-    "latest_close":191.4,
+    "latest_close":191.8,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":29550
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":271063
   },
   {
     "ticker":"ENOG.L",
     "name":"Energean plc",
     "pct_change_1w":null,
-    "latest_close":644.5,
+    "latest_close":647.5,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":25850
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":32913
   },
   {
     "ticker":"ESNT.L",
     "name":"Essentra plc",
     "pct_change_1w":null,
-    "latest_close":107.6,
+    "latest_close":110.2,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":122891
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":226432
   },
   {
     "ticker":"EVOK.L",
     "name":"evoke plc",
     "pct_change_1w":null,
-    "latest_close":47.88,
+    "latest_close":47.5,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":33025
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":1295316
   },
   {
     "ticker":"EZJ.L",
     "name":"easyJet plc",
     "pct_change_1w":null,
-    "latest_close":693.8,
+    "latest_close":697.6,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":51810
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":2018607
   },
   {
     "ticker":"FAN.L",
     "name":"Volution Group plc",
     "pct_change_1w":null,
-    "latest_close":622.0,
+    "latest_close":628.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":596
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":315214
   },
   {
     "ticker":"FGP.L",
     "name":"FirstGroup plc",
     "pct_change_1w":null,
-    "latest_close":235.6,
+    "latest_close":236.6,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":73334
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":84135
   },
   {
     "ticker":"FXPO.L",
     "name":"Ferrexpo plc",
     "pct_change_1w":null,
-    "latest_close":29.39,
+    "latest_close":27.44,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":123961
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":418718
   },
   {
     "ticker":"GAW.L",
     "name":"Games Workshop Group PLC",
     "pct_change_1w":null,
-    "latest_close":14500.0,
+    "latest_close":14460.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":7751
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":13877
   },
   {
     "ticker":"GDWN.L",
@@ -293,179 +293,179 @@
     "pct_change_1w":null,
     "latest_close":14740.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":549
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":1199
   },
   {
     "ticker":"GEN.L",
     "name":"Genuit Group plc",
     "pct_change_1w":null,
-    "latest_close":243.83,
+    "latest_close":247.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":27569
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":69025
   },
   {
     "ticker":"GFTU.L",
     "name":"Grafton Group plc",
     "pct_change_1w":null,
-    "latest_close":965.5,
+    "latest_close":966.8,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":5845
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":64405
   },
   {
     "ticker":"GNC.L",
     "name":"Greencore Group plc",
     "pct_change_1w":null,
-    "latest_close":307.2,
+    "latest_close":306.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":87308
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":808665
   },
   {
     "ticker":"GRG.L",
     "name":"Greggs plc",
     "pct_change_1w":null,
-    "latest_close":2260.0,
+    "latest_close":2256.02,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":5989
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":60867
   },
   {
     "ticker":"HAS.L",
     "name":"Hays plc",
     "pct_change_1w":null,
-    "latest_close":75.12,
+    "latest_close":75.25,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":81197
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":383825
   },
   {
     "ticker":"HBR.L",
     "name":"Harbour Energy plc",
     "pct_change_1w":null,
-    "latest_close":247.2,
+    "latest_close":242.8,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":714622
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":771886
   },
   {
     "ticker":"HFG.L",
     "name":"Hilton Food Group plc",
     "pct_change_1w":null,
-    "latest_close":717.5,
+    "latest_close":696.5,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":5924
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":42863
   },
   {
     "ticker":"HILS.L",
     "name":"Hill & Smith PLC",
     "pct_change_1w":null,
-    "latest_close":3077.5,
+    "latest_close":3050.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":9415
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":27571
   },
   {
     "ticker":"HTG.L",
     "name":"Hunting PLC",
     "pct_change_1w":null,
-    "latest_close":380.5,
+    "latest_close":371.5,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":22941
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":82696
   },
   {
     "ticker":"IBST.L",
     "name":"Ibstock plc",
     "pct_change_1w":null,
-    "latest_close":69.48,
+    "latest_close":67.2,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":72063
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":1904805
   },
   {
     "ticker":"INCH.L",
     "name":"Inchcape plc",
     "pct_change_1w":null,
-    "latest_close":686.3,
+    "latest_close":690.5,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":88536
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":102522
   },
   {
     "ticker":"ITH.L",
     "name":"Ithaca Energy plc",
     "pct_change_1w":null,
-    "latest_close":231.0,
+    "latest_close":222.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":209671
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":779521
   },
   {
     "ticker":"JDW.L",
     "name":"J D Wetherspoon plc",
     "pct_change_1w":null,
-    "latest_close":1030.0,
+    "latest_close":1046.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":2067
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":14195
   },
   {
     "ticker":"JMAT.L",
     "name":"Johnson Matthey Plc",
     "pct_change_1w":null,
-    "latest_close":2534.0,
+    "latest_close":2512.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":13083
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":72501
   },
   {
     "ticker":"KLR.L",
     "name":"Keller Group plc",
     "pct_change_1w":null,
-    "latest_close":2854.0,
+    "latest_close":2814.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":4101
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":16931
   },
   {
     "ticker":"MAB.L",
     "name":"Mitchells & Butlers plc",
     "pct_change_1w":null,
-    "latest_close":301.0,
+    "latest_close":300.5,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":7182
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":40087
   },
   {
     "ticker":"MCG.L",
     "name":"Mobico Group Plc",
     "pct_change_1w":null,
-    "latest_close":44.22,
+    "latest_close":44.96,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":322884
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":546863
   },
   {
     "ticker":"MEGP.L",
     "name":"ME Group International plc",
     "pct_change_1w":null,
-    "latest_close":103.8,
+    "latest_close":102.8,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":192971
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":171354
   },
   {
     "ticker":"MGAM.L",
     "name":"Morgan Advanced Materials plc",
     "pct_change_1w":null,
-    "latest_close":270.0,
+    "latest_close":270.5,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":39254
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":87561
   },
   {
     "ticker":"MGNS.L",
@@ -473,26 +473,26 @@
     "pct_change_1w":null,
     "latest_close":4268.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":30878
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":29433
   },
   {
     "ticker":"MOON.L",
     "name":"Moonpig Group plc",
     "pct_change_1w":null,
-    "latest_close":222.0,
+    "latest_close":214.4,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":58157
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":155536
   },
   {
     "ticker":"MSLH.L",
     "name":"Marshalls plc",
     "pct_change_1w":null,
-    "latest_close":156.4,
+    "latest_close":157.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":39496
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":270937
   },
   {
     "ticker":"MTO.L",
@@ -500,223 +500,223 @@
     "pct_change_1w":null,
     "latest_close":211.8,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":10784
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":609837
   },
   {
     "ticker":"PAGE.L",
     "name":"PageGroup plc",
     "pct_change_1w":null,
-    "latest_close":232.8,
+    "latest_close":239.2,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":12935
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":94964
   },
   {
     "ticker":"PETS.L",
     "name":"Pets at Home Group Plc",
     "pct_change_1w":null,
-    "latest_close":297.05,
+    "latest_close":291.2,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":112496
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":202232
   },
   {
     "ticker":"PFD.L",
     "name":"Premier Foods plc",
     "pct_change_1w":null,
-    "latest_close":197.02,
+    "latest_close":197.2,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":36012
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":1015955
   },
   {
     "ticker":"PSN.L",
     "name":"Persimmon Plc",
     "pct_change_1w":null,
-    "latest_close":1148.34,
+    "latest_close":1179.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":107501
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":980082
   },
   {
     "ticker":"PTEC.L",
     "name":"Playtech plc",
     "pct_change_1w":null,
-    "latest_close":377.2,
+    "latest_close":366.4,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":5123
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":72690
   },
   {
     "ticker":"PZC.L",
     "name":"PZ Cussons Plc",
     "pct_change_1w":null,
-    "latest_close":93.63,
+    "latest_close":94.4,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":31317
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":95882
   },
   {
     "ticker":"QQ.L",
     "name":"QinetiQ Group plc",
     "pct_change_1w":null,
-    "latest_close":541.5,
+    "latest_close":540.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":35524
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":222546
   },
   {
     "ticker":"RHIM.L",
     "name":"RHI Magnesita N.V.",
     "pct_change_1w":null,
-    "latest_close":2370.0,
+    "latest_close":2385.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":7641
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":9412
   },
   {
     "ticker":"ROR.L",
     "name":"Rotork plc",
     "pct_change_1w":null,
-    "latest_close":498.2,
+    "latest_close":498.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":150760
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":944958
   },
   {
     "ticker":"SHEL.L",
     "name":"Shell plc",
     "pct_change_1w":null,
-    "latest_close":3636.0,
+    "latest_close":3519.5,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":659162
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":2966758
   },
   {
     "ticker":"SMWH.L",
     "name":"WH Smith PLC",
     "pct_change_1w":null,
-    "latest_close":344.6,
+    "latest_close":336.4,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":4899
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":123863
   },
   {
     "ticker":"SRP.L",
     "name":"Serco Group plc",
     "pct_change_1w":null,
-    "latest_close":284.0,
+    "latest_close":289.4,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":46070
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":180215
   },
   {
     "ticker":"SSPG.L",
     "name":"SSP Group plc",
     "pct_change_1w":null,
-    "latest_close":161.7,
+    "latest_close":161.9,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":95456
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":356659
   },
   {
     "ticker":"STEM.L",
     "name":"SThree plc",
     "pct_change_1w":null,
-    "latest_close":316.5,
+    "latest_close":319.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":53913
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":56604
   },
   {
     "ticker":"TATE.L",
     "name":"Tate & Lyle plc",
     "pct_change_1w":null,
-    "latest_close":563.5,
+    "latest_close":563.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":82237
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":1354581
   },
   {
     "ticker":"TPK.L",
     "name":"Travis Perkins plc",
     "pct_change_1w":null,
-    "latest_close":560.0,
+    "latest_close":545.5,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":6117
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":29907
   },
   {
     "ticker":"TRN.L",
     "name":"Trainline Plc",
     "pct_change_1w":null,
-    "latest_close":193.52,
+    "latest_close":190.05,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":17708
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":1075563
   },
   {
     "ticker":"TUI1.DE",
     "name":"TUI AG",
     "pct_change_1w":null,
-    "latest_close":7.23,
+    "latest_close":7.21,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":275150
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":689856
   },
   {
     "ticker":"VCT.L",
     "name":"Victrex plc",
     "pct_change_1w":null,
-    "latest_close":986.0,
+    "latest_close":1006.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":11998
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":27677
   },
   {
     "ticker":"VSVS.L",
     "name":"Vesuvius plc",
     "pct_change_1w":null,
-    "latest_close":483.0,
+    "latest_close":480.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":125971
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":433656
   },
   {
     "ticker":"VTY.L",
     "name":"Vistry Group PLC",
     "pct_change_1w":null,
-    "latest_close":59.55,
+    "latest_close":52.2,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":756345
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":3150266
   },
   {
     "ticker":"WIZZ.L",
     "name":"Wizz Air Holdings Plc",
     "pct_change_1w":null,
-    "latest_close":1148.0,
+    "latest_close":1147.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":104480
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":311662
   },
   {
     "ticker":"WOSG.L",
     "name":"Watches of Switzerland Group plc",
     "pct_change_1w":null,
-    "latest_close":696.5,
+    "latest_close":708.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":77537
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":73951
   },
   {
     "ticker":"ZIG.L",
     "name":"Zigup Plc",
     "pct_change_1w":null,
-    "latest_close":481.5,
+    "latest_close":490.0,
     "week_ago_close":null,
-    "latest_date":"2026-12-11 00:00:00",
-    "volume":55007
+    "latest_date":"2026-12-15 00:00:00",
+    "volume":2153430
   }
 ]
