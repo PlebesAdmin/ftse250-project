@@ -324,6 +324,15 @@
     "volume":302585
   },
   {
+    "ticker":"TUI1.DE",
+    "name":"TUI AG",
+    "pct_change_1w":1.74,
+    "latest_close":7.14,
+    "week_ago_close":7.02,
+    "latest_date":"2026-12-28 00:00:00",
+    "volume":1430378
+  },
+  {
     "ticker":"GRG.L",
     "name":"Greggs plc",
     "pct_change_1w":1.62,
@@ -342,15 +351,6 @@
     "volume":122837
   },
   {
-    "ticker":"VSVS.L",
-    "name":"Vesuvius plc",
-    "pct_change_1w":1.38,
-    "latest_close":484.0,
-    "week_ago_close":477.4,
-    "latest_date":"2026-12-24 00:00:00",
-    "volume":208610
-  },
-  {
     "ticker":"TPK.L",
     "name":"Travis Perkins plc",
     "pct_change_1w":1.38,
@@ -358,6 +358,15 @@
     "week_ago_close":543.5,
     "latest_date":"2026-12-24 00:00:00",
     "volume":75215
+  },
+  {
+    "ticker":"VSVS.L",
+    "name":"Vesuvius plc",
+    "pct_change_1w":1.38,
+    "latest_close":484.0,
+    "week_ago_close":477.4,
+    "latest_date":"2026-12-24 00:00:00",
+    "volume":208610
   },
   {
     "ticker":"KLR.L",
@@ -403,15 +412,6 @@
     "week_ago_close":212.6,
     "latest_date":"2026-12-24 00:00:00",
     "volume":106568
-  },
-  {
-    "ticker":"TUI1.DE",
-    "name":"TUI AG",
-    "pct_change_1w":0.84,
-    "latest_close":7.23,
-    "week_ago_close":7.17,
-    "latest_date":"2026-12-23 00:00:00",
-    "volume":3259703
   },
   {
     "ticker":"VCT.L",
@@ -549,15 +549,6 @@
     "volume":783605
   },
   {
-    "ticker":"FAN.L",
-    "name":"Volution Group plc",
-    "pct_change_1w":0.0,
-    "latest_close":634.0,
-    "week_ago_close":634.0,
-    "latest_date":"2026-12-24 00:00:00",
-    "volume":62562
-  },
-  {
     "ticker":"MAB.L",
     "name":"Mitchells & Butlers plc",
     "pct_change_1w":0.0,
@@ -592,6 +583,15 @@
     "week_ago_close":230.8,
     "latest_date":"2026-12-24 00:00:00",
     "volume":532668
+  },
+  {
+    "ticker":"FAN.L",
+    "name":"Volution Group plc",
+    "pct_change_1w":-0.16,
+    "latest_close":634.0,
+    "week_ago_close":635.0,
+    "latest_date":"2026-12-28 00:00:00",
+    "volume":163931
   },
   {
     "ticker":"PAGE.L",
