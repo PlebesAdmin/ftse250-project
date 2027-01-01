@@ -162,15 +162,6 @@
     "volume":229862
   },
   {
-    "ticker":"VTY.L",
-    "name":"Vistry Group PLC",
-    "pct_change_1w":2.53,
-    "latest_close":50.2,
-    "week_ago_close":48.96,
-    "latest_date":"2026-12-31 00:00:00",
-    "volume":1535025
-  },
-  {
     "ticker":"DEC.L",
     "name":"Diversified Energy Company PLC",
     "pct_change_1w":2.53,
@@ -178,6 +169,15 @@
     "week_ago_close":989.0,
     "latest_date":"2026-12-31 00:00:00",
     "volume":21682
+  },
+  {
+    "ticker":"VTY.L",
+    "name":"Vistry Group PLC",
+    "pct_change_1w":2.53,
+    "latest_close":50.2,
+    "week_ago_close":48.96,
+    "latest_date":"2026-12-31 00:00:00",
+    "volume":1535025
   },
   {
     "ticker":"BREE.L",
@@ -603,15 +603,6 @@
     "volume":635957
   },
   {
-    "ticker":"PZC.L",
-    "name":"PZ Cussons Plc",
-    "pct_change_1w":-0.94,
-    "latest_close":95.3,
-    "week_ago_close":96.2,
-    "latest_date":"2026-12-31 00:00:00",
-    "volume":217332
-  },
-  {
     "ticker":"ATG.L",
     "name":"Auction Technology Group plc",
     "pct_change_1w":-0.94,
@@ -619,6 +610,15 @@
     "week_ago_close":447.4,
     "latest_date":"2026-12-31 00:00:00",
     "volume":118557
+  },
+  {
+    "ticker":"PZC.L",
+    "name":"PZ Cussons Plc",
+    "pct_change_1w":-0.94,
+    "latest_close":95.3,
+    "week_ago_close":96.2,
+    "latest_date":"2026-12-31 00:00:00",
+    "volume":217332
   },
   {
     "ticker":"PETS.L",
@@ -693,6 +693,15 @@
     "volume":1990322
   },
   {
+    "ticker":"EVOK.L",
+    "name":"evoke plc",
+    "pct_change_1w":-5.38,
+    "latest_close":44.0,
+    "week_ago_close":46.5,
+    "latest_date":"2026-12-31 00:00:00",
+    "volume":0
+  },
+  {
     "ticker":"AML.L",
     "name":"Aston Martin Lagonda global Holdings plc",
     "pct_change_1w":-6.83,
@@ -700,15 +709,6 @@
     "week_ago_close":32.2,
     "latest_date":"2026-12-31 00:00:00",
     "volume":463869
-  },
-  {
-    "ticker":"EVOK.L",
-    "name":"evoke plc",
-    "pct_change_1w":null,
-    "latest_close":44.0,
-    "week_ago_close":null,
-    "latest_date":"2026-12-30 00:00:00",
-    "volume":0
   },
   {
     "ticker":"TUI1.DE",
